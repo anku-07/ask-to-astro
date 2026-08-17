@@ -3,6 +3,7 @@
 import { SubServicePackageCardWrapper } from '@/styles/StyledComponents/SubServicePackageCardWrapper';
 import { Box, Button, Typography } from '@mui/material';
 import { Info, MessageSquare, Phone, Star, Video } from 'lucide-react';
+import { useRouter } from 'next/navigation';
 import * as React from 'react';
 
 export interface ISubServicePackageCardProps {
@@ -25,6 +26,8 @@ const SubServicePackageCard: React.FC<ISubServicePackageCardProps> = ({
   callPrice,
   videoPrice,
 }) => {
+  const router = useRouter();
+
   return (
     <SubServicePackageCardWrapper>
       {/* Top Header Row */}
@@ -53,7 +56,9 @@ const SubServicePackageCard: React.FC<ISubServicePackageCardProps> = ({
             </Box>
             <Typography className='channel-name'>Chat</Typography>
           </Box>
-          <Button className='price-btn'>{chatPrice}</Button>
+          <Button className='price-btn' onClick={() => router.push('/purcase-service')}>
+            {chatPrice}
+          </Button>
         </Box>
 
         {/* Call Option */}
@@ -64,7 +69,9 @@ const SubServicePackageCard: React.FC<ISubServicePackageCardProps> = ({
             </Box>
             <Typography className='channel-name'>Call</Typography>
           </Box>
-          <Button className='price-btn'>{callPrice}</Button>
+          <Button className='price-btn' onClick={() => router.push('/purcase-service')}>
+            {callPrice}
+          </Button>
         </Box>
 
         {/* Video Call Option */}
@@ -75,7 +82,9 @@ const SubServicePackageCard: React.FC<ISubServicePackageCardProps> = ({
             </Box>
             <Typography className='channel-name'>Video Call</Typography>
           </Box>
-          <Button className='price-btn'>{videoPrice}</Button>
+          <Button className='price-btn' onClick={() => router.push('/purcase-service')}>
+            {videoPrice}
+          </Button>
         </Box>
       </Box>
 

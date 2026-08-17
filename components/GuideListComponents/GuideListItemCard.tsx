@@ -93,7 +93,7 @@ const GuideListItemCard: React.FC<IGuideListItemCardProps> = ({
 
           <Button
             component={Link}
-            href={`/guides/${id}`}
+            href={`/services/`}
             className='book-now-btn'
           >
             Book Now

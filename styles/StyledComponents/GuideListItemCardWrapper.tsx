@@ -8,6 +8,7 @@ export const GuideListItemCardWrapper = styled(Box)`
   padding: 22px 24px;
   display: flex;
   align-items: center;
+  flex-direction: column;
   gap: 24px;
   transition: all 0.3s ease-in-out;
   box-shadow: 0 4px 20px rgba(27, 31, 59, 0.04);

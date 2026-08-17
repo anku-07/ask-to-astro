@@ -17,7 +17,7 @@ const GuidesSection = () => {
             Our <span className='highlight'>Guides</span>
           </Typography>
 
-          <Button component={Link} href='/guides' className='see-all-btn'>
+          <Button component={Link} href='/guide-list/' className='see-all-btn'>
             See All
           </Button>
         </Box>
