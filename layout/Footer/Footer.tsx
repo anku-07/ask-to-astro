@@ -6,7 +6,6 @@ import { Box, Button, Container, Typography } from '@mui/material';
 import { Apple, AtSign, Camera, Globe, Play, Share2, Video } from 'lucide-react';
 import Image from 'next/image';
 import Link from 'next/link';
-import * as React from 'react';
 
 const Footer = () => {
   const quickLinks = [
@@ -23,8 +22,9 @@ const Footer = () => {
         <Box className='ftr-wrapper'>
           {/* Left Column */}
           <Box className='ftr-col left-col'>
-            <Link href='/' style={{ textDecoration: 'none' }}>
-              <Image src={assest.logo_img} width={180} height={32} alt='Divine11 Astro' priority />
+            <Link href='/' style={{ textDecoration: 'none' }} className='ftrLogo'>
+              <Image src={assest.askToastro} width={180} height={32} alt='Divine11 Astro' priority />
+              <Typography variant='caption'>Ask To Astro</Typography>
             </Link>
 
             <Typography className='address-text'>
@@ -102,7 +102,7 @@ const Footer = () => {
             <Box className='newsletter-box'>
               <Typography className='section-title'>Newsletters</Typography>
               <Typography className='news-text'>Get Important News Regularly</Typography>
-              <Box component='form' className='news-form' onSubmit={(e) => e.preventDefault()}>
+              <Box component='form' className='news-form' onSubmit={e => e.preventDefault()}>
                 <input type='email' placeholder='Your email address' required />
                 <Button type='submit' className='submit-btn'>
                   Submit
@@ -122,4 +122,3 @@ const Footer = () => {
 };
 
 export default Footer;
-

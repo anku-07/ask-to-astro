@@ -1,4 +1,5 @@
 'use client';
+import { dmSans } from '@/mui-theme/_muiTheme';
 import { styled } from '@mui/material';
 import Box from '@mui/material/Box';
 
@@ -30,6 +31,7 @@ export const HeaderWrap = styled(Box)`
       margin-left: 10px;
       font-weight: 700;
       color: ${({ theme }) => theme.palette.primary.main};
+      font-family: ${dmSans.style.fontFamily};
     }
   }
 

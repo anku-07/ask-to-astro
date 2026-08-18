@@ -1,13 +1,31 @@
 'use client';
+import { dmSans } from '@/mui-theme/_muiTheme';
 import { styled } from '@mui/material';
 import Box from '@mui/material/Box';
 
 export const FooterWrap = styled(Box)`
-  background-color: #1B1F3B;
-  color: #F5EDE4;
+  background-color: #1b1f3b;
+  color: #f5ede4;
   padding: 60px 0 0 0;
   width: 100%;
-  border-top: 1px solid #2E3564;
+  border-top: 1px solid #2e3564;
+
+  .ftrLogo {
+    display: flex;
+    align-items: center;
+    img {
+      max-width: 50px;
+      object-fit: contain;
+    }
+
+    span {
+      font-size: 20px;
+      font-weight: 700;
+      font-family: ${dmSans.style.fontFamily};
+      color: #d4af37;
+      margin-left: 10px;
+    }
+  }
 
   .ftr-wrapper {
     display: flex;
@@ -48,7 +66,7 @@ export const FooterWrap = styled(Box)`
     .section-title {
       font-size: 16px;
       font-weight: 600;
-      color: #D4AF37;
+      color: #d4af37;
       margin-bottom: 12px;
       font-family: inherit;
     }
@@ -56,20 +74,20 @@ export const FooterWrap = styled(Box)`
     .address-text {
       font-size: 14px;
       line-height: 1.5;
-      color: #F5EDE4;
+      color: #f5ede4;
       margin: 16px 0 24px 0;
     }
 
     .email-label {
       font-size: 13px;
-      color: #B8A98C;
+      color: #b8a98c;
       margin-bottom: 2px;
     }
 
     .email-val {
       font-size: 18px;
       font-weight: 600;
-      color: #F5EDE4;
+      color: #f5ede4;
       margin-bottom: 24px;
     }
 
@@ -79,8 +97,8 @@ export const FooterWrap = styled(Box)`
       flex-wrap: wrap;
 
       .join-btn {
-        border: 1.5px solid #D4AF37;
-        color: #D4AF37;
+        border: 1.5px solid #d4af37;
+        color: #d4af37;
         border-radius: 24px;
         padding: 6px 20px;
         font-size: 13px;
@@ -90,8 +108,8 @@ export const FooterWrap = styled(Box)`
         transition: all 0.2s ease-in-out;
 
         &:hover {
-          background-color: #D4AF37;
-          color: #1B1F3B;
+          background-color: #d4af37;
+          color: #1b1f3b;
         }
       }
     }
@@ -105,12 +123,12 @@ export const FooterWrap = styled(Box)`
       a {
         font-size: 14px;
         font-weight: 500;
-        color: #F5EDE4;
+        color: #f5ede4;
         text-decoration: none;
         transition: color 0.2s ease-in-out;
 
         &:hover {
-          color: #D4AF37;
+          color: #d4af37;
         }
       }
     }
@@ -121,8 +139,8 @@ export const FooterWrap = styled(Box)`
       margin-bottom: 24px;
 
       .app-btn {
-        background: linear-gradient(135deg, #C1440E 0%, #8A2E0A 100%);
-        color: #FFFFFF;
+        background: linear-gradient(135deg, #c1440e 0%, #8a2e0a 100%);
+        color: #ffffff;
         border-radius: 8px;
         padding: 5px 12px;
         text-transform: none;
@@ -135,7 +153,7 @@ export const FooterWrap = styled(Box)`
         transition: all 0.2s ease;
 
         &:hover {
-          background: linear-gradient(135deg, #8A2E0A 0%, #6E2205 100%);
+          background: linear-gradient(135deg, #8a2e0a 0%, #6e2205 100%);
         }
 
         .btn-text {
@@ -171,11 +189,11 @@ export const FooterWrap = styled(Box)`
         width: 36px;
         height: 36px;
         border-radius: 50%;
-        border: 1px solid #D4AF37;
+        border: 1px solid #d4af37;
         display: flex;
         align-items: center;
         justify-content: center;
-        color: #D4AF37;
+        color: #d4af37;
         background: rgba(46, 53, 100, 0.6);
         text-decoration: none;
         transition: all 0.2s ease-in-out;
@@ -186,11 +204,11 @@ export const FooterWrap = styled(Box)`
         }
 
         &:hover {
-          background-color: #D4AF37;
-          color: #1B1F3B;
+          background-color: #d4af37;
+          color: #1b1f3b;
 
           svg path {
-            fill: #1B1F3B;
+            fill: #1b1f3b;
           }
         }
       }
@@ -201,15 +219,15 @@ export const FooterWrap = styled(Box)`
 
       .news-text {
         font-size: 14px;
-        color: #F5EDE4;
+        color: #f5ede4;
         margin-bottom: 12px;
       }
 
       .news-form {
         display: flex;
         align-items: center;
-        background: #2E3564;
-        border: 1px solid #E5DCCF;
+        background: #2e3564;
+        border: 1px solid #e5dccf;
         border-radius: 30px;
         padding: 3px 3px 3px 16px;
         max-width: 320px;
@@ -219,17 +237,17 @@ export const FooterWrap = styled(Box)`
           outline: none;
           background: transparent;
           font-size: 13px;
-          color: #F5EDE4;
+          color: #f5ede4;
           width: 100%;
 
           &::placeholder {
-            color: #B8A98C;
+            color: #b8a98c;
           }
         }
 
         .submit-btn {
-          background: linear-gradient(135deg, #C1440E 0%, #8A2E0A 100%);
-          color: #FFFFFF;
+          background: linear-gradient(135deg, #c1440e 0%, #8a2e0a 100%);
+          color: #ffffff;
           border-radius: 20px;
           padding: 6px 20px;
           font-size: 13px;
@@ -238,7 +256,7 @@ export const FooterWrap = styled(Box)`
           box-shadow: none;
 
           &:hover {
-            background: linear-gradient(135deg, #8A2E0A 0%, #6E2205 100%);
+            background: linear-gradient(135deg, #8a2e0a 0%, #6e2205 100%);
           }
         }
       }
@@ -246,8 +264,8 @@ export const FooterWrap = styled(Box)`
   }
 
   .copyright-bar {
-    background-color: #0F1226;
-    border-top: 1px solid #2E3564;
+    background-color: #0f1226;
+    border-top: 1px solid #2e3564;
     padding: 14px 0;
     margin-top: 45px;
     text-align: center;
@@ -255,7 +273,7 @@ export const FooterWrap = styled(Box)`
     p {
       font-size: 13px;
       font-weight: 500;
-      color: #B8A98C;
+      color: #b8a98c;
       margin: 0;
     }
   }
