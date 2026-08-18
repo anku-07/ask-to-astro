@@ -4,8 +4,8 @@ import { outfit, dmSans } from '@/mui-theme/_muiTheme';
 import Providers from './providers';
 
 export const metadata: Metadata = {
-  title: 'CycleSmart Tech UI',
-  description: "Recycle your tech, we'll pay you cash.",
+  title: 'Ask To Astro',
+  description: 'Ask To Astro',
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
