@@ -2,7 +2,6 @@
 
 import assest from '@/json/assest';
 import { HeaderWrap } from '@/styles/StyledComponents/HeaderWrapper';
-import { Apple, Menu, Play } from 'lucide-react';
 import { Button, Container, Stack } from '@mui/material';
 import AppBar from '@mui/material/AppBar';
 import Box from '@mui/material/Box';
@@ -15,6 +14,7 @@ import ListItemButton from '@mui/material/ListItemButton';
 import ListItemText from '@mui/material/ListItemText';
 import Toolbar from '@mui/material/Toolbar';
 import Typography from '@mui/material/Typography';
+import { Apple, Menu, Play } from 'lucide-react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
@@ -91,7 +91,10 @@ export default function Header({ roleType }: IHeaderProps) {
       <List>
         {navItems.map((item, index) => (
           <ListItem disablePadding key={index}>
-            <Link href={item.route} style={{ width: '100%', textDecoration: 'none', color: 'inherit' }}>
+            <Link
+              href={item.route}
+              style={{ width: '100%', textDecoration: 'none', color: 'inherit' }}
+            >
               <ListItemButton sx={{ textAlign: 'center' }}>
                 <ListItemText primary={item.name} />
               </ListItemButton>
@@ -117,12 +120,20 @@ export default function Header({ roleType }: IHeaderProps) {
               <Menu size={20} />
             </IconButton>
             <Link href='/' className='headerLogo'>
-              <Image src={assest.logo_img} width={180} height={32} alt='Divine11 Astro' priority />
+              <Image
+                src={assest.askToastro}
+                width={180}
+                height={32}
+                alt='Divine11 Astro'
+                priority
+              />
+              <Typography variant='caption'>Ask To Astro</Typography>
             </Link>
 
             <Box sx={{ display: { xs: 'none', md: 'flex' } }} className='navbar'>
               {navItems.map((item, index) => {
-                const isActive = pathname === item.route || (item.route === '/' && pathname === '/');
+                const isActive =
+                  pathname === item.route || (item.route === '/' && pathname === '/');
                 return (
                   <Link
                     href={item.route}
@@ -136,7 +147,7 @@ export default function Header({ roleType }: IHeaderProps) {
             </Box>
 
             <Stack direction='row' alignItems='center' className='hdr_rgt'>
-              <Button component='a' href='#' className='app-btn'>
+              {/* <Button component='a' href='#' className='app-btn'>
                 <Play size={16} fill='currentColor' />
                 <Box className='btn-text'>
                   <span className='small-text'>GET IT ON</span>
@@ -150,7 +161,7 @@ export default function Header({ roleType }: IHeaderProps) {
                   <span className='small-text'>Download on the</span>
                   <span className='big-text'>App Store</span>
                 </Box>
-              </Button>
+              </Button> */}
 
               <Button
                 type='button'
@@ -186,4 +197,3 @@ export default function Header({ roleType }: IHeaderProps) {
     </HeaderWrap>
   );
 }
-

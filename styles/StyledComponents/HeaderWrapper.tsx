@@ -3,8 +3,8 @@ import { styled } from '@mui/material';
 import Box from '@mui/material/Box';
 
 export const HeaderWrap = styled(Box)`
-  background-color: #FAF3E8;
-  border-bottom: 1px solid #E5DCCF;
+  background-color: #faf3e8;
+  border-bottom: 1px solid #e5dccf;
   width: 100%;
 
   .MuiToolbar-root {
@@ -22,6 +22,14 @@ export const HeaderWrap = styled(Box)`
 
     img {
       object-fit: contain;
+      max-width: 50px;
+    }
+
+    span {
+      font-size: 20px;
+      margin-left: 10px;
+      font-weight: 700;
+      color: ${({ theme }) => theme.palette.primary.main};
     }
   }
 
@@ -34,18 +42,18 @@ export const HeaderWrap = styled(Box)`
     a {
       font-weight: 500;
       font-size: 15px;
-      color: #1A1A1A;
+      color: #1a1a1a;
       position: relative;
       text-decoration: none;
       padding: 6px 0;
       transition: all 0.2s ease-in-out;
 
       &:hover {
-        color: #C1440E;
+        color: #c1440e;
       }
 
       &.active {
-        color: #C1440E;
+        color: #c1440e;
         font-weight: 600;
 
         &::after {
@@ -56,7 +64,7 @@ export const HeaderWrap = styled(Box)`
           transform: translateX(-50%);
           width: 28px;
           height: 4px;
-          background-color: #C1440E;
+          background-color: #c1440e;
           border-radius: 4px;
         }
       }
@@ -69,8 +77,8 @@ export const HeaderWrap = styled(Box)`
     gap: 10px;
 
     .app-btn {
-      background: linear-gradient(135deg, #C1440E 0%, #8A2E0A 100%);
-      color: #FFFFFF;
+      background: linear-gradient(135deg, #c1440e 0%, #8a2e0a 100%);
+      color: #ffffff;
       border-radius: 8px;
       padding: 5px 12px;
       text-transform: none;
@@ -83,7 +91,7 @@ export const HeaderWrap = styled(Box)`
       transition: all 0.2s ease;
 
       &:hover {
-        background: linear-gradient(135deg, #8A2E0A 0%, #6E2205 100%);
+        background: linear-gradient(135deg, #8a2e0a 0%, #6e2205 100%);
         box-shadow: 0 4px 12px rgba(193, 68, 14, 0.3);
       }
 
@@ -110,8 +118,8 @@ export const HeaderWrap = styled(Box)`
     }
 
     .login-btn {
-      background: linear-gradient(135deg, #C1440E 0%, #8A2E0A 100%);
-      color: #FFFFFF;
+      background: linear-gradient(135deg, #c1440e 0%, #8a2e0a 100%);
+      color: #ffffff;
       border-radius: 8px;
       padding: 8px 22px;
       font-size: 15px;
@@ -122,7 +130,7 @@ export const HeaderWrap = styled(Box)`
       min-width: 80px;
 
       &:hover {
-        background: linear-gradient(135deg, #8A2E0A 0%, #6E2205 100%);
+        background: linear-gradient(135deg, #8a2e0a 0%, #6e2205 100%);
         box-shadow: 0 4px 12px rgba(193, 68, 14, 0.3);
       }
     }
